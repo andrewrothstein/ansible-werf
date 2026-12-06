@@ -1,6 +1,6 @@
 ---
 # defaults file for werf
-werf_ver: 2.35.4
+werf_ver: 3.14.0
 werf_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -383,3 +383,597 @@ werf_checksums:
     linux-arm64: sha256:6f327c3c04136083012548fed28c25e2132facbf95754d5e4253243b77668c18
     # https://tuf.werf.io/targets/releases/2.35.4/windows-amd64/bin/werf.exe
     windows-amd64: sha256:b0a29467954036096ab77e53c16e2d85dcb7307945637dd1d200aee9e24064e3
+  '2.36.4':
+    # https://tuf.werf.io/targets/releases/2.36.4/darwin-amd64/bin/werf
+    darwin-amd64: sha256:5b261a1c62cdbbd0e4293ba4b3ff521f868e73e026adf3f853d9383757b4fd73
+    # https://tuf.werf.io/targets/releases/2.36.4/darwin-arm64/bin/werf
+    darwin-arm64: sha256:5e5e5281ec4f7e0796f938691e6fc5921d523913f1f6fb923486a9cacc7ab0f8
+    # https://tuf.werf.io/targets/releases/2.36.4/linux-amd64/bin/werf
+    linux-amd64: sha256:c73e8cf2fd84a9f6d51ef9912a8ce5ff489261ae0b1b9a7033935f55bcd9034c
+    # https://tuf.werf.io/targets/releases/2.36.4/linux-arm64/bin/werf
+    linux-arm64: sha256:8bf905bac5e27d67845c491713becfd725ea25a412a0afb08f26b0ab8839bb03
+    # https://tuf.werf.io/targets/releases/2.36.4/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:91bd7891bf28b0c868ca9efc234c93e9c8974d861230a2bc99b264d7e2a5026f
+  '2.37.1':
+    # https://tuf.werf.io/targets/releases/2.37.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:f4679a0a849b4174db719a365ace5bbfeca6449e06db0ce80ea72ef601d0ffcb
+    # https://tuf.werf.io/targets/releases/2.37.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:5c8c620119b4ce74d4f543d17936d3f1a41c6ff6bcf16de3fab4abbf687a743f
+    # https://tuf.werf.io/targets/releases/2.37.1/linux-amd64/bin/werf
+    linux-amd64: sha256:5a772adc0572f132373ad765163dfb736ba61da295dfed8a68f93aaaf6a71163
+    # https://tuf.werf.io/targets/releases/2.37.1/linux-arm64/bin/werf
+    linux-arm64: sha256:4f70d72ee78b09203a7484cbd084df403303bfad3ffff1eca98502cf49fdfb1f
+    # https://tuf.werf.io/targets/releases/2.37.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f9f449b1b9c72e480596628bbad5e617fc2ee98f3c7a765806b8773d2b6394b0
+  '2.38.1':
+    # https://tuf.werf.io/targets/releases/2.38.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:ff0c3764695b86944a31c74e1472571f476e8a2008d3d84ceeb1784e1ba28110
+    # https://tuf.werf.io/targets/releases/2.38.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:23d48a2c91dfc4960e6643fbf116dd7f5b659006aa2825c9f61058be5dd5b135
+    # https://tuf.werf.io/targets/releases/2.38.1/linux-amd64/bin/werf
+    linux-amd64: sha256:2f7ea72c4498a29daf2bec97d26983487cbf41e09080b0da17b6da3990425ed4
+    # https://tuf.werf.io/targets/releases/2.38.1/linux-arm64/bin/werf
+    linux-arm64: sha256:ed25cf7a638fa52495ab307cd8582f67f71269d4958eceadad769524c3322124
+    # https://tuf.werf.io/targets/releases/2.38.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a491b19b5e6beec71f90490853daaa732999e2c59558e56c75cb81457f694970
+  '2.43.1':
+    # https://tuf.werf.io/targets/releases/2.43.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:363f87739dc88cfb05229a43e401f937694eea0809dae8cfb7ac2a9b19790c01
+    # https://tuf.werf.io/targets/releases/2.43.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:f1473f2781787f67d62e26ffecd5ab155f125800eebc685c06b3f99520c3fdf9
+    # https://tuf.werf.io/targets/releases/2.43.1/linux-amd64/bin/werf
+    linux-amd64: sha256:ba7b1edac0a7e2afcf7e492e4da7978fb0b8ae8c3a1ee0057da878d7c0a03c09
+    # https://tuf.werf.io/targets/releases/2.43.1/linux-arm64/bin/werf
+    linux-arm64: sha256:b45cf4768b62dceaddc07e8b105ffe67ff71872fbd8ea2c283de1054af0e0b55
+    # https://tuf.werf.io/targets/releases/2.43.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:090e9766bf43eb5d3ceccdfce1fa5c759c80a4ea6bfbbfd920c454d9973bf73e
+  '2.44.1':
+    # https://tuf.werf.io/targets/releases/2.44.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:666bfda07f901358edd2c5f9e56ee2cef01efe5c03b2c11feb35ac475c0cbe5f
+    # https://tuf.werf.io/targets/releases/2.44.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:ccc847f16fd810df1ea29e63cc25c6cdc240fb4ab280f43619c70db200fca11c
+    # https://tuf.werf.io/targets/releases/2.44.1/linux-amd64/bin/werf
+    linux-amd64: sha256:31f25edcd722bbb1d923aef7c4b621391899545f25be4bd9d29d5b99564e9105
+    # https://tuf.werf.io/targets/releases/2.44.1/linux-arm64/bin/werf
+    linux-arm64: sha256:cfdfb3ecb0621c883965c7537f2017dc9eaecec55a0452bf0e44d7321ffdae7c
+    # https://tuf.werf.io/targets/releases/2.44.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:2247582ea3a45dc86cfe25833abffac82a339ce8eb1386d217847f4c3cdd43ae
+  '2.45.1':
+    # https://tuf.werf.io/targets/releases/2.45.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:4b53eb940e3dc1bd61626f40bc3bad283b003f2a5b79c4032408bb9a3df303ed
+    # https://tuf.werf.io/targets/releases/2.45.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:11ad5e23729b3b0d6f76d2fb6d53fb0b72efc065a6069fabcd0cfe63d56ed1c9
+    # https://tuf.werf.io/targets/releases/2.45.1/linux-amd64/bin/werf
+    linux-amd64: sha256:04fe3f9ec51673d12a7567eecbe7662c80454f99fbe69e9ee3a326083189c184
+    # https://tuf.werf.io/targets/releases/2.45.1/linux-arm64/bin/werf
+    linux-arm64: sha256:939ef0a0fa6fe46609d616dac92d0f32edaa2ad805e2d881c41f90164e41aefa
+    # https://tuf.werf.io/targets/releases/2.45.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:3470f5bb5d2d28c3aa551ef14f576624f55e322beac24b6521bff8715ec68697
+  '2.47.1':
+    # https://tuf.werf.io/targets/releases/2.47.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:a7ce73e127361c53c78ca69820fe243442efea7128ad52d1dca4c2294c96f0e9
+    # https://tuf.werf.io/targets/releases/2.47.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:05d137807700ea874d846e4d64ca4350190fe3afd0e9d91ceff39979bf7e552e
+    # https://tuf.werf.io/targets/releases/2.47.1/linux-amd64/bin/werf
+    linux-amd64: sha256:d8d22e9894a78ee5226ffe11a9881cc5734c5e4fdcb08862d794bab5b2894bfb
+    # https://tuf.werf.io/targets/releases/2.47.1/linux-arm64/bin/werf
+    linux-arm64: sha256:c1865df35c16e39e189739a3f1c5c5cdd62d795f934bbe0f74deb1ad1824239f
+    # https://tuf.werf.io/targets/releases/2.47.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a92550bd8099a68ba7076b6509b0dae559516e4394e040fa291cb523f4270179
+  '2.47.3':
+    # https://tuf.werf.io/targets/releases/2.47.3/darwin-amd64/bin/werf
+    darwin-amd64: sha256:96ab5eb84a5b38ce92d2503365c14c737138d5ecafca2eb2df2718e9a657a6fb
+    # https://tuf.werf.io/targets/releases/2.47.3/darwin-arm64/bin/werf
+    darwin-arm64: sha256:e788c5c29c2c87504e4aafc6d1df1cca50c1474b1506909dd5917e24e45cd0ef
+    # https://tuf.werf.io/targets/releases/2.47.3/linux-amd64/bin/werf
+    linux-amd64: sha256:96f9a039bacccbf8642966844cbd2f50175b4b047f962c82bb5f528f717b6b01
+    # https://tuf.werf.io/targets/releases/2.47.3/linux-arm64/bin/werf
+    linux-arm64: sha256:15cd597329801cfc8ae9dbb9e8c57adbbb7869261677a27199b0d6e61485e26a
+    # https://tuf.werf.io/targets/releases/2.47.3/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f24a82c2fed20aebbf0f6061c90cf589ce5a9f6c2d5f508ab561c2c94db51e6b
+  '2.47.5':
+    # https://tuf.werf.io/targets/releases/2.47.5/darwin-amd64/bin/werf
+    darwin-amd64: sha256:67ced00f499088982d0b6bc1dbae2860ceebbacdd6d7d338043271b32c39b77e
+    # https://tuf.werf.io/targets/releases/2.47.5/darwin-arm64/bin/werf
+    darwin-arm64: sha256:ea5c3e671eefdc88540250e72bb5f6fabc6b0a428056b047db735f30244d1d8a
+    # https://tuf.werf.io/targets/releases/2.47.5/linux-amd64/bin/werf
+    linux-amd64: sha256:979d2e1e3d8d5b6c7e483058b0d13d23f2647b89b04f3697fd10f809d067c770
+    # https://tuf.werf.io/targets/releases/2.47.5/linux-arm64/bin/werf
+    linux-arm64: sha256:cfb4d5670f8ba166bb2545b546e0f1e64303a3c0a5fdc88a39d88d53a7bdb64e
+    # https://tuf.werf.io/targets/releases/2.47.5/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:4a48858a52cb3a92958946e6e51ef5ebdf013a082a3da229cb25025a6519abb9
+  '2.47.9':
+    # https://tuf.werf.io/targets/releases/2.47.9/darwin-amd64/bin/werf
+    darwin-amd64: sha256:c887ad731aa32b0be81ed61670df2882512e5aa52156f3a67c290638b59ed5c0
+    # https://tuf.werf.io/targets/releases/2.47.9/darwin-arm64/bin/werf
+    darwin-arm64: sha256:1077a4f61476747517d1d2a03c99c7eafb91b1f7101e055846a632f88c1c1ac6
+    # https://tuf.werf.io/targets/releases/2.47.9/linux-amd64/bin/werf
+    linux-amd64: sha256:3bb4b4451aaf62f6db5ee9ce166cdeb0c1567be129f94ba50011278a7873504f
+    # https://tuf.werf.io/targets/releases/2.47.9/linux-arm64/bin/werf
+    linux-arm64: sha256:33e27d2fc3bf7c8502ce83a3177f3136e2c5dfd6ec629f64cb4c992c0864ba71
+    # https://tuf.werf.io/targets/releases/2.47.9/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:fafaa4ce9914efa51ab13b5d50a4bb8b0b9a117430df7ac3e3a7fc6971f501bd
+  '2.48.2':
+    # https://tuf.werf.io/targets/releases/2.48.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:ca8dd664e561d373b55f15d42bc71092b4d51b69c0e3e6c81e25a265efb7a3f4
+    # https://tuf.werf.io/targets/releases/2.48.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:1b09b2ad2fe01ea40f9db7495f73e044650d25c52695397ab64afc28ea491995
+    # https://tuf.werf.io/targets/releases/2.48.2/linux-amd64/bin/werf
+    linux-amd64: sha256:2afaccdef9ba7da86318d3f72a0dc6c8add5c704501264a1cfad2b577aa2deda
+    # https://tuf.werf.io/targets/releases/2.48.2/linux-arm64/bin/werf
+    linux-arm64: sha256:9c73d3faee10549b19c621304ccd935dff364051343292a8a6a8f0d91fe88c29
+    # https://tuf.werf.io/targets/releases/2.48.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:eaa81161a4ef579377a4db010d457605f12dff0fbc65d3d43efa1968d8f848e3
+  '2.48.3':
+    # https://tuf.werf.io/targets/releases/2.48.3/darwin-amd64/bin/werf
+    darwin-amd64: sha256:bc891c1239141ad694cac8438167ea32676b3f54bd047b5ed833ea35e6d8155f
+    # https://tuf.werf.io/targets/releases/2.48.3/darwin-arm64/bin/werf
+    darwin-arm64: sha256:0b8df233cc39c241c7669d565ceb8a1ebbdf647b4e8dca059aa828faad8edb90
+    # https://tuf.werf.io/targets/releases/2.48.3/linux-amd64/bin/werf
+    linux-amd64: sha256:b64a1b0ecc3dd8297796ced425bd2de2497364fcad365375b0ffdfe7bd38a606
+    # https://tuf.werf.io/targets/releases/2.48.3/linux-arm64/bin/werf
+    linux-arm64: sha256:0d07711df6000569393e75bd487bbc6cd18075e0642e197d243e72f147e43b97
+    # https://tuf.werf.io/targets/releases/2.48.3/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:b9e6068a292b3268012832b7cb82d612f0f9bcbfbf3d8615819e06e03ac275ef
+  '2.51.5':
+    # https://tuf.werf.io/targets/releases/2.51.5/darwin-amd64/bin/werf
+    darwin-amd64: sha256:492a301fece7288e344bca22e3e7ed575b1276b6444bcb03a308f134af4a19ce
+    # https://tuf.werf.io/targets/releases/2.51.5/darwin-arm64/bin/werf
+    darwin-arm64: sha256:051a28d47de580b82e7ea614555859489962c19c4f3e161585c8e426f2e882b4
+    # https://tuf.werf.io/targets/releases/2.51.5/linux-amd64/bin/werf
+    linux-amd64: sha256:611f50e9c1c8e86d4778fae4f612d06327e99f68f3be9f93dd4f9c3fe1b3c132
+    # https://tuf.werf.io/targets/releases/2.51.5/linux-arm64/bin/werf
+    linux-arm64: sha256:73fc96fd0399bc96a649db7e8e7fa30090e2949eb35d374eb170bdf3c2cad9ef
+    # https://tuf.werf.io/targets/releases/2.51.5/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:d17109e6b09eb6af97c28a7d7c6c7a9416872088426215f119d6bd010a72f98a
+  '2.51.6':
+    # https://tuf.werf.io/targets/releases/2.51.6/darwin-amd64/bin/werf
+    darwin-amd64: sha256:0cbb3fd6badecbb40628c2226ae28fb243190ab82845022b512d4c69ea31b077
+    # https://tuf.werf.io/targets/releases/2.51.6/darwin-arm64/bin/werf
+    darwin-arm64: sha256:ceb2e23fe421f193cce3018806ecd13b8dc9ad1dc63cf5408ddadda96742a9da
+    # https://tuf.werf.io/targets/releases/2.51.6/linux-amd64/bin/werf
+    linux-amd64: sha256:34e651e846fd80683c846e72b7a3393e0b4f4fa7b269e6caed9e08424d3196ba
+    # https://tuf.werf.io/targets/releases/2.51.6/linux-arm64/bin/werf
+    linux-arm64: sha256:f28e2cac1403e74de765e0a7370eabd3daf0d12222030959e4b905544625fb65
+    # https://tuf.werf.io/targets/releases/2.51.6/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:6faa574e6ed556093423916a4743f50e95635868b564b88b36d5e937c7128fd3
+  '2.51.7':
+    # https://tuf.werf.io/targets/releases/2.51.7/darwin-amd64/bin/werf
+    darwin-amd64: sha256:de38a7af186fc11adbd7aa25db3dfcdaf746e141cfca2f0f71a86ed073488a86
+    # https://tuf.werf.io/targets/releases/2.51.7/darwin-arm64/bin/werf
+    darwin-arm64: sha256:e3c6df8105d46af96cd59673a62fb971afc9e40df1657973a06f5b493b37f69a
+    # https://tuf.werf.io/targets/releases/2.51.7/linux-amd64/bin/werf
+    linux-amd64: sha256:0fbad6d3159c4ef2e50ca6961aac7684b66a212a60e80e5660cea8626f00e722
+    # https://tuf.werf.io/targets/releases/2.51.7/linux-arm64/bin/werf
+    linux-arm64: sha256:dd6dc955ec9923af644be418b78eed57473cbd7ac4f7d9096e7dcc292a932bd5
+    # https://tuf.werf.io/targets/releases/2.51.7/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:36974dedc2625408e95999aa826a60008a983e14a757da0c2d94e724c9a49464
+  '2.55.0':
+    # https://tuf.werf.io/targets/releases/2.55.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:0ebd96ce9778c3f10a0737931b155c1779f81195f0e84f424dfee581bbe459ea
+    # https://tuf.werf.io/targets/releases/2.55.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:9c9ac636a14415fde98cdaaff0d1559c9bf9a7243b66ecce82a4afaf40890aaf
+    # https://tuf.werf.io/targets/releases/2.55.0/linux-amd64/bin/werf
+    linux-amd64: sha256:ebc0a3351f37b00fb3ca4c05a9426b423f92f7d85436f15ff4680be804808a22
+    # https://tuf.werf.io/targets/releases/2.55.0/linux-arm64/bin/werf
+    linux-arm64: sha256:a21fa2df3617d1af7a892a1eda7b012654298f1c15b1deb6c3cdb41fc8ebd5ca
+    # https://tuf.werf.io/targets/releases/2.55.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f49903ff1152b90694deda3ede8e544045de536129dd9363900c8e0c5ff381e7
+  '2.55.3':
+    # https://tuf.werf.io/targets/releases/2.55.3/darwin-amd64/bin/werf
+    darwin-amd64: sha256:a49342d4e4c0f81f41b002d9afc7ab28657dd1243266a32e420fb524bb07c2cc
+    # https://tuf.werf.io/targets/releases/2.55.3/darwin-arm64/bin/werf
+    darwin-arm64: sha256:1717ab920b0aaa6db7f6f0f62c2aa78a2cad5d223926117da55fe26f29f826e1
+    # https://tuf.werf.io/targets/releases/2.55.3/linux-amd64/bin/werf
+    linux-amd64: sha256:3dad79916dcb72bc084ef0941f45cc87f596efa34c2b9ba332dec5bcb3cba304
+    # https://tuf.werf.io/targets/releases/2.55.3/linux-arm64/bin/werf
+    linux-arm64: sha256:3a7bb24d856779192bb86070ccbb44316ca3c63037c611744b8cc2891bf1814b
+    # https://tuf.werf.io/targets/releases/2.55.3/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:ea418e4c4d7e3d3d109c8fc1b535179e758510cc0c8245fd38930d64ea4fe419
+  '2.55.4':
+    # https://tuf.werf.io/targets/releases/2.55.4/darwin-amd64/bin/werf
+    darwin-amd64: sha256:39a6bfd74f3102c4c3c2d4c4f11ca339b026d62fa728a6e8d0a7e8a1d097825c
+    # https://tuf.werf.io/targets/releases/2.55.4/darwin-arm64/bin/werf
+    darwin-arm64: sha256:b173dfaa977c2e2e999db983b86fe43ce9d6ba8ba25231754d374983b7673776
+    # https://tuf.werf.io/targets/releases/2.55.4/linux-amd64/bin/werf
+    linux-amd64: sha256:2b4990773c3de1ae1affd4e90c6b032541ffde3cf46ad706a0b94ac3c42eb6b1
+    # https://tuf.werf.io/targets/releases/2.55.4/linux-arm64/bin/werf
+    linux-arm64: sha256:66a75401c432d2672dcfbdbc216e7f1196e1a5d4c91cc20b6709a9e47e2b9477
+    # https://tuf.werf.io/targets/releases/2.55.4/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:507f0480b265bf19d044c362dcda8d5f9aab60c6b73e69190063c04c09cd47d3
+  '2.55.5':
+    # https://tuf.werf.io/targets/releases/2.55.5/darwin-amd64/bin/werf
+    darwin-amd64: sha256:fbdec7eed90e560bb693ee612996acbea2f3f4efb18262d1a2b0c5fcd966ed99
+    # https://tuf.werf.io/targets/releases/2.55.5/darwin-arm64/bin/werf
+    darwin-arm64: sha256:b1ee27d8915d0f0eae3c882666a1078dc66bac1efa2c7f66434945fb30db361c
+    # https://tuf.werf.io/targets/releases/2.55.5/linux-amd64/bin/werf
+    linux-amd64: sha256:ef7ed561303f9fd5bc20d71e6d19413d35ba794537915beaacee768a7c08443b
+    # https://tuf.werf.io/targets/releases/2.55.5/linux-arm64/bin/werf
+    linux-arm64: sha256:8f9f94f6c518cc7255826127681ea48f3d172ad94e00cd0cb16696c0fe828517
+    # https://tuf.werf.io/targets/releases/2.55.5/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:1726a7a6755742011729406315ee4f0e80bd73b17fe2d735dfc1f0a314ecd078
+  '2.56.2':
+    # https://tuf.werf.io/targets/releases/2.56.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:5b54fb1ce2834295c0b11d85c9cff8c681d5d16f0c73dbc1e433e46595c9d5dd
+    # https://tuf.werf.io/targets/releases/2.56.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:8076bc4f1b82533d181df83729161c1ffe358560f36bd3ba1c49323bf63c1310
+    # https://tuf.werf.io/targets/releases/2.56.2/linux-amd64/bin/werf
+    linux-amd64: sha256:f85947229e9bc64ba37a116691e1afbcdcf68085713e18ce4d679f8a60b054c1
+    # https://tuf.werf.io/targets/releases/2.56.2/linux-arm64/bin/werf
+    linux-arm64: sha256:7eb5eee02499abee382184229758bb95b8df4577bcd3916a69240bee69911bf0
+    # https://tuf.werf.io/targets/releases/2.56.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:7dd1a52627ebfd1bcf05d3418d9e464c4a0b11306b2e0694a16a90510f4f2e00
+  '2.57.1':
+    # https://tuf.werf.io/targets/releases/2.57.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:b8f196eb12753584ff2a47c7b013f0738b42d7db2b4da10018ae2d8d934c48c0
+    # https://tuf.werf.io/targets/releases/2.57.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:b40f117f777a6d39372bf99041c380307eb4a5a6cf831dbbeaa817fb797ecf68
+    # https://tuf.werf.io/targets/releases/2.57.1/linux-amd64/bin/werf
+    linux-amd64: sha256:b3b15ee5ff3152dbf59ffa82ee78d8df455955ea108977f87f2c8d16e23c02ea
+    # https://tuf.werf.io/targets/releases/2.57.1/linux-arm64/bin/werf
+    linux-arm64: sha256:bc48194b7bc91f4e2988bec42356631d7544e9c4fa517efa40e4d55ed9fccd31
+    # https://tuf.werf.io/targets/releases/2.57.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:78d19f1a0365812fb0fc322fce74eb19d77db68ef12a10f25ccd6c7354adc936
+  '2.57.2':
+    # https://tuf.werf.io/targets/releases/2.57.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:22d8fcae656478009bb58da09fa66182654e8b95961b7506a9d09c93646feee5
+    # https://tuf.werf.io/targets/releases/2.57.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:3fd7ae951b3c1d741ac664077cb2c3937c5af87945be6d36e21f9d44064162bf
+    # https://tuf.werf.io/targets/releases/2.57.2/linux-amd64/bin/werf
+    linux-amd64: sha256:059105b4ee54a976ba71e3b4bb093dde2e320edd0f8042091fccb5e670f48db4
+    # https://tuf.werf.io/targets/releases/2.57.2/linux-arm64/bin/werf
+    linux-arm64: sha256:7557b35b67ad3e0221be9564b900fd3f232cc093f95daf5b4f6a13ab1c3bce7d
+    # https://tuf.werf.io/targets/releases/2.57.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:d0c0590ac55e13458e2f60d281425bfb2734b87dc1b6d7657eac64d36e69c3be
+  '2.62.2':
+    # https://tuf.werf.io/targets/releases/2.62.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:b29f6819407631ed9fa5ee9ce3919b559bc47603dce84cf8fff6780e96ffc61b
+    # https://tuf.werf.io/targets/releases/2.62.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:6ad5874726c6f0cd0353c705f28f8827b86d45159772d522f3e21731b9f16a03
+    # https://tuf.werf.io/targets/releases/2.62.2/linux-amd64/bin/werf
+    linux-amd64: sha256:9ea4e7433707bd9a289635d83ec1b45a7a9baa25f7eab0c0098750690dc31e62
+    # https://tuf.werf.io/targets/releases/2.62.2/linux-arm64/bin/werf
+    linux-arm64: sha256:1621492e0fe172f0d85927110468e8a0d771bc267f27a02588a1431bc3aa7da3
+    # https://tuf.werf.io/targets/releases/2.62.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:1f53953de96fae5f090f9f428decc3bd8b7a2860f50f6e712ddcb730324f0a9d
+  '2.63.0':
+    # https://tuf.werf.io/targets/releases/2.63.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:7a3442ef4fb87761132f652710be73042af5f6cf150afc280b3599c30a205c0d
+    # https://tuf.werf.io/targets/releases/2.63.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:71340337c3dcdb75663290b54a64d55e9c47813480f2d454b068e3ebe5dc12cf
+    # https://tuf.werf.io/targets/releases/2.63.0/linux-amd64/bin/werf
+    linux-amd64: sha256:cdf89aa888e1042f4cee8dd9723e119fc3c72f0f84fbf8f506ad59aee1dbdebb
+    # https://tuf.werf.io/targets/releases/2.63.0/linux-arm64/bin/werf
+    linux-arm64: sha256:602c0bfe6ee369f2a7080c7ff55a84199ee59051900d3558253d6b917585adef
+    # https://tuf.werf.io/targets/releases/2.63.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:431ce95fce526e12500f4380c431ff8530709291a9f7e95284472b4badb761af
+  '2.63.1':
+    # https://tuf.werf.io/targets/releases/2.63.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:b33ce499d0928f249ce83e7aadf5f578dc54a1fe69caf3158b10b51250af9deb
+    # https://tuf.werf.io/targets/releases/2.63.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:ba2ef28caae0719a27e9718545fb9a9350ddeed1c10004f3d9d39a0b423be564
+    # https://tuf.werf.io/targets/releases/2.63.1/linux-amd64/bin/werf
+    linux-amd64: sha256:825fbfee95924c94bba1fcfb9482b8ef8c0995745839ca1863cb0b3bff4b982a
+    # https://tuf.werf.io/targets/releases/2.63.1/linux-arm64/bin/werf
+    linux-arm64: sha256:06ce3e572d3584ccd50270a320252da2eb069838885dc43768a10571110e992c
+    # https://tuf.werf.io/targets/releases/2.63.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a3d91af250f366bb6d95b305402311f151fbc28b0cdf964b26f8c2addfc4caed
+  '2.64.0':
+    # https://tuf.werf.io/targets/releases/2.64.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:a263fcae3d4521a95f43b55fae8f91e29f635a311167f2905a003bcd143cabd4
+    # https://tuf.werf.io/targets/releases/2.64.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:328f162bf5a0980962ddb4226d800b51850712df54afd88195a1f7d271a3f036
+    # https://tuf.werf.io/targets/releases/2.64.0/linux-amd64/bin/werf
+    linux-amd64: sha256:97c5cb3947f606d5f3ca6da327a06150768ed3a5508e655309ee5bb6c6d6c1a6
+    # https://tuf.werf.io/targets/releases/2.64.0/linux-arm64/bin/werf
+    linux-arm64: sha256:0a0457560a9f95ccd079ed7f7c52c1a855815519e0847a30af7a6a5354f4ac53
+    # https://tuf.werf.io/targets/releases/2.64.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:da9ff2c85860596a54d4c65fc8ee1f22e584c56c99ab11af7ce4a4cd3dd335d0
+  '2.65.3':
+    # https://tuf.werf.io/targets/releases/2.65.3/darwin-amd64/bin/werf
+    darwin-amd64: sha256:13503e65e2bdee812999c28f3d679b9cf2dae131a9408eeaef916ca7e3c85cd9
+    # https://tuf.werf.io/targets/releases/2.65.3/darwin-arm64/bin/werf
+    darwin-arm64: sha256:c614084dc867b1c94e51f519e5b6964aab0dbebe0e5a334a502160ccdef22dee
+    # https://tuf.werf.io/targets/releases/2.65.3/linux-amd64/bin/werf
+    linux-amd64: sha256:a94f648fe9da8d36bf22d7281ba0c39fe60db86468eaab8ea8176c6b3288272c
+    # https://tuf.werf.io/targets/releases/2.65.3/linux-arm64/bin/werf
+    linux-arm64: sha256:ef2eafe77dc8bf2bdfa751a75922eec8ec36146f4409181051a71e83c9a24590
+    # https://tuf.werf.io/targets/releases/2.65.3/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:4ebb85475420c05996e35200699019cfd80fad33cc84b02ec2d6b3532616b15c
+  '2.65.4':
+    # https://tuf.werf.io/targets/releases/2.65.4/darwin-amd64/bin/werf
+    darwin-amd64: sha256:500037ecf8501ceec612ece7cf6f63c3f132fbab8355151a31a2a6f3c86e4c3a
+    # https://tuf.werf.io/targets/releases/2.65.4/darwin-arm64/bin/werf
+    darwin-arm64: sha256:c33bc0c7194563e27c0ce995ec795a74af921e2636ba31bf60f515f53a4419e1
+    # https://tuf.werf.io/targets/releases/2.65.4/linux-amd64/bin/werf
+    linux-amd64: sha256:c024b436e829f8c7a3deba4cc8bef4650ada3205deda9410fbea34ce2c4d34bd
+    # https://tuf.werf.io/targets/releases/2.65.4/linux-arm64/bin/werf
+    linux-arm64: sha256:3669ee62c0eb29e1903bff0af2ec346239940fdcd94d674750820c3b0e832a69
+    # https://tuf.werf.io/targets/releases/2.65.4/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:248b93572dd364df06eed24fd3e86736d5354873ba8a359e8bd2ee11cb37d496
+  '2.67.1':
+    # https://tuf.werf.io/targets/releases/2.67.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:4d9f4a1e801cd4e3c7f670eff496b59b09d9ab1c0423a6bbca90fda82151a251
+    # https://tuf.werf.io/targets/releases/2.67.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:add5a0baf594e8e024afc375f6c41973b4f457d61ec8004b6aafd5e5baf94e8f
+    # https://tuf.werf.io/targets/releases/2.67.1/linux-amd64/bin/werf
+    linux-amd64: sha256:566a8303ecdaf39502e635e45174ca2b6495704ddef70852d0ff021de0cc726c
+    # https://tuf.werf.io/targets/releases/2.67.1/linux-arm64/bin/werf
+    linux-arm64: sha256:77ab7496e712b0331d8a32470f2636598d88ae552d814dcc22b93d44e8bdcae7
+    # https://tuf.werf.io/targets/releases/2.67.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:05a6554d683364efe1bfbd6ee3fcf8e01051b87f1979c7f68bb84d0cca9acf55
+  '2.67.2':
+    # https://tuf.werf.io/targets/releases/2.67.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:918d9e7df9680f25549f7b7c8e8abcc6c47ae5d5d3d416fc424012e05e3c2ce1
+    # https://tuf.werf.io/targets/releases/2.67.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:38284959694a79d74eed4de96b33f4c244ff52700962adfbe43d44e27d207b69
+    # https://tuf.werf.io/targets/releases/2.67.2/linux-amd64/bin/werf
+    linux-amd64: sha256:026c5e323105430954e4a61f860b11b9677347c57f5a6fc45afdf3e0b50523c1
+    # https://tuf.werf.io/targets/releases/2.67.2/linux-arm64/bin/werf
+    linux-arm64: sha256:8dd6b14286bd7b5c0a42c6378274770e826387ce84fc9617f71c9c5072a34ef9
+    # https://tuf.werf.io/targets/releases/2.67.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a908626de06e6e00f3929b4e7285cd68807420b6033ab30709ff9ca9bfbd7ff8
+  '2.68.0':
+    # https://tuf.werf.io/targets/releases/2.68.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:a941b6ebf85938ce36bfdc00e8202b78205d5022c0561b679685125e4c8aec6a
+    # https://tuf.werf.io/targets/releases/2.68.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:3dbcfe70eea4dff51892131ae3165871595dec82add9b96bb984b1df2d9414e9
+    # https://tuf.werf.io/targets/releases/2.68.0/linux-amd64/bin/werf
+    linux-amd64: sha256:e673f6c54f905b502cfb7338924708c8974ae6adcdfc966bd4115e4fca8459a5
+    # https://tuf.werf.io/targets/releases/2.68.0/linux-arm64/bin/werf
+    linux-arm64: sha256:30134a3502649719b49f3a28b85796e6b37884078bff06dcb0acc7b1dfc63275
+    # https://tuf.werf.io/targets/releases/2.68.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f8b3c9d3b17b5318c56c1b8edc74dd5df13da9498d3c35ee50d3f173f2e20961
+  '2.68.1':
+    # https://tuf.werf.io/targets/releases/2.68.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:76d29f6b8c28524c3da91f56ca4193a57ce0b3133a23e79416197486080595a8
+    # https://tuf.werf.io/targets/releases/2.68.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:6ebcb4f7b8005444a1fb0b776b5393dd60200a4c991dc3bfa486d017a4e83b8c
+    # https://tuf.werf.io/targets/releases/2.68.1/linux-amd64/bin/werf
+    linux-amd64: sha256:dab205de9fc931389694e8f2d4b63f028f3452a8aefa4332d00afe0628ef8fcb
+    # https://tuf.werf.io/targets/releases/2.68.1/linux-arm64/bin/werf
+    linux-arm64: sha256:f1edc91eafa35f47e48e8a2ebc7bc63c1b2d7d62731ea569a5206105f318a45c
+    # https://tuf.werf.io/targets/releases/2.68.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:e8a0f9eb57965f057064314d1c54c85c2e250be50b65008c1ffc427dfda7373e
+  '2.68.2':
+    # https://tuf.werf.io/targets/releases/2.68.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:2e1a4c65cf40b3cf98a77c96a652c674a74d89a7365786dc24128c023517fbcc
+    # https://tuf.werf.io/targets/releases/2.68.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:209426db117d090fe4527c9a16781d6cfa6908c03b8f7aad4350016f122a44ec
+    # https://tuf.werf.io/targets/releases/2.68.2/linux-amd64/bin/werf
+    linux-amd64: sha256:2ebaf90e3fade222bc041d418447c694531f9a6a12a7713ac4def7fd32f777ed
+    # https://tuf.werf.io/targets/releases/2.68.2/linux-arm64/bin/werf
+    linux-arm64: sha256:c80eff299c9a694f43fab91f05a3c127d6ab13d9c2c1cec9dc6c8d0e00946b9e
+    # https://tuf.werf.io/targets/releases/2.68.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:670aa9aa540abfd094fc099121299202070e6f18ec07e713bc7e62f58e7ebe77
+  '2.69.1':
+    # https://tuf.werf.io/targets/releases/2.69.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:20f0ac0f4783461719739fbc2ee26bf090fc08395ab96dfcc560e22c733dfd0b
+    # https://tuf.werf.io/targets/releases/2.69.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:aeb5a4bcb6de858e727f68283b5e9a2845e483f16489ce18a8200d8629d2f8b4
+    # https://tuf.werf.io/targets/releases/2.69.1/linux-amd64/bin/werf
+    linux-amd64: sha256:d30796f0e676f689b4e950d0c325a07ee006d9db175e0c8fc4b260fc06371f6c
+    # https://tuf.werf.io/targets/releases/2.69.1/linux-arm64/bin/werf
+    linux-arm64: sha256:24329a8be00003a768270f29819cd52e8166bc0dec2f10b2c155b5f6b5cfdf33
+    # https://tuf.werf.io/targets/releases/2.69.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:c67baa93b8470daa474f27bbb8601c7ee5fdddcafa330c268546ae7326f40fcd
+  '2.70.0':
+    # https://tuf.werf.io/targets/releases/2.70.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:3f13ac287811cbca514b131515ef41e0fadf2b142ca114acf31359c82aac0de9
+    # https://tuf.werf.io/targets/releases/2.70.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:53f1f7d55e9360a5f67e0a39d8becbd8995107663eb1d3bf372d6a0fe9245972
+    # https://tuf.werf.io/targets/releases/2.70.0/linux-amd64/bin/werf
+    linux-amd64: sha256:59bfedf7a846e1ca3baea37a55a5e79fa5fdac55ddd1adb06387a106aa3ead03
+    # https://tuf.werf.io/targets/releases/2.70.0/linux-arm64/bin/werf
+    linux-arm64: sha256:fccc4d3013abc5267519dcd6ed74159e3aef853f1d780d5f34bf78c9cb05ce5d
+    # https://tuf.werf.io/targets/releases/2.70.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:3d1f822aa98cd8ee3caa08f4ab2dc3819af597714dfc4dc71a2a0a4837d00561
+  '2.71.0':
+    # https://tuf.werf.io/targets/releases/2.71.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:e05d6a5701c5b648fe6a391113c083034cf4636ad110a947c4ff6a5ee811f848
+    # https://tuf.werf.io/targets/releases/2.71.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:da2740ad7770c23bbeb3b1292d526f78263be141b4faeab8250556ca90ebf759
+    # https://tuf.werf.io/targets/releases/2.71.0/linux-amd64/bin/werf
+    linux-amd64: sha256:0fa5c7c94003ade4639aa911ddbb449c59cf285156a1a93fd93895adf298f97b
+    # https://tuf.werf.io/targets/releases/2.71.0/linux-arm64/bin/werf
+    linux-arm64: sha256:cc9b43d0ec84eb71a875fdcda7015fae1b79eccd06c464b59ca35489c864edb1
+    # https://tuf.werf.io/targets/releases/2.71.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:ba78583d7f6e8e4c651931b8f194a4a1398a3b87765f916dceb3e1ba7676e5e2
+  '2.72.2':
+    # https://tuf.werf.io/targets/releases/2.72.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:6cf023c21f423b1514f6bf565a28dda98dff24289e91ed91c19b34a88f021963
+    # https://tuf.werf.io/targets/releases/2.72.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:9a596c4f083aa2b999534be4b4fc9eefe5ed119a0fb540ff633576e480b4e934
+    # https://tuf.werf.io/targets/releases/2.72.2/linux-amd64/bin/werf
+    linux-amd64: sha256:29b9afc7d18d4788c737d523bc78884f06f17f3071d7755ed93eec0ccd6e8c05
+    # https://tuf.werf.io/targets/releases/2.72.2/linux-arm64/bin/werf
+    linux-arm64: sha256:50a7c77ccbc1f2ba1becfe1a9a7fbb9c68b66a4db7190972d1349a67e179fe61
+    # https://tuf.werf.io/targets/releases/2.72.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:2184a38321d444387e8328f519bcb297135bb955800acaef82d568cba27cabaa
+  '2.73.1':
+    # https://tuf.werf.io/targets/releases/2.73.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:e0dd68dc65aba2b4185bb458d09dfea4a145736076de14d18da8e0b776495bb3
+    # https://tuf.werf.io/targets/releases/2.73.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:06c87768061130e3b03c457126b3d985559a251009012383bf436cd6348d9cde
+    # https://tuf.werf.io/targets/releases/2.73.1/linux-amd64/bin/werf
+    linux-amd64: sha256:2851285c9722ea6142207ff0ee4cdfb98469f6a5ec56adcce8c8bb404a553312
+    # https://tuf.werf.io/targets/releases/2.73.1/linux-arm64/bin/werf
+    linux-arm64: sha256:b0e06a50cff20a5c06adb3f4586489cd3bcd2986fb060c878e9b642a17c3376e
+    # https://tuf.werf.io/targets/releases/2.73.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:ba7d866bd21df1b10ad5accedc375ed9434b52fba84225ca933457a203fb6ec7
+  '2.73.2':
+    # https://tuf.werf.io/targets/releases/2.73.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:2da585ae631c56760bfb006402c436099c03290225b2a219d9e2296480dfe261
+    # https://tuf.werf.io/targets/releases/2.73.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:5134ca2a6e8ac1c3eee584eafcb184301702a6dd28368f00c24a899af1b40141
+    # https://tuf.werf.io/targets/releases/2.73.2/linux-amd64/bin/werf
+    linux-amd64: sha256:5bd7de0940dc38b63945e8fd6fc5f33191915c0d8637a609fb4308e2cc8495e8
+    # https://tuf.werf.io/targets/releases/2.73.2/linux-arm64/bin/werf
+    linux-arm64: sha256:a1935f41c9602fa8e5b2e1dd97c44612122e8797c0f35791a67d5ce2762390c7
+    # https://tuf.werf.io/targets/releases/2.73.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:03215a95f1adc17b30362ca1b408b8ca48b8e14e7601009f5b2668817db32825
+  '2.74.0':
+    # https://tuf.werf.io/targets/releases/2.74.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:a6cb2e2992f08587d15e7682b51ec7bccbdd66df151ccb25ade16a939d773b33
+    # https://tuf.werf.io/targets/releases/2.74.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:40f9219ca89da533aa8b0b40948473ecdca730ac2f3f9e0bc3cae4ec9665c0da
+    # https://tuf.werf.io/targets/releases/2.74.0/linux-amd64/bin/werf
+    linux-amd64: sha256:2474452e7269f3867866d6fd6dc0c332cf2f0335ed0bb7a6fa60c8314975da47
+    # https://tuf.werf.io/targets/releases/2.74.0/linux-arm64/bin/werf
+    linux-arm64: sha256:69714b8403469d51f202eb39dfdbbeaed271de06604af3bafa2d215c44207ba3
+    # https://tuf.werf.io/targets/releases/2.74.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f30441c6d7e2862610ec290594fc5869efe0ec07a5c323b0127d9b0349b10a46
+  '2.75.3':
+    # https://tuf.werf.io/targets/releases/2.75.3/darwin-amd64/bin/werf
+    darwin-amd64: sha256:6cb6624ee3dfdeddaa4edcc4ca8f7363bfd62467caeac0ea8b0638189befb9e9
+    # https://tuf.werf.io/targets/releases/2.75.3/darwin-arm64/bin/werf
+    darwin-arm64: sha256:2c7c71284fdaf236d57070080d81e3a007e7a5dbb4345a653e7613347ec00f8f
+    # https://tuf.werf.io/targets/releases/2.75.3/linux-amd64/bin/werf
+    linux-amd64: sha256:40d6c7846c43f27928fb180d44fb35297d059e6107d9d29ad70170edaa7d223c
+    # https://tuf.werf.io/targets/releases/2.75.3/linux-arm64/bin/werf
+    linux-arm64: sha256:07f657708d01160d0cdd1f21c5ac4af3791056bf662b8be6dd0f44c9028d90df
+    # https://tuf.werf.io/targets/releases/2.75.3/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:d7b3fba6f764635158356407a58a3e705e8c1c7c93131564babb0429e8d34dbc
+  '2.76.0':
+    # https://tuf.werf.io/targets/releases/2.76.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:e7236a94f0254896cf5ccb65b1f94931260b57592f9b624c1e786f4e1700cd7c
+    # https://tuf.werf.io/targets/releases/2.76.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:d761f43378e72ab82b05c6dcb394bf0ea282ce3396c91807e04a18f8abb4577d
+    # https://tuf.werf.io/targets/releases/2.76.0/linux-amd64/bin/werf
+    linux-amd64: sha256:078511459d0ba81111c629c3d4ecb24dc41a3736736f515084aef38182344202
+    # https://tuf.werf.io/targets/releases/2.76.0/linux-arm64/bin/werf
+    linux-arm64: sha256:6286687d6f4a97f5cd37d10c0415cc0810cd5dde44ce94263995f0ad36dd08d3
+    # https://tuf.werf.io/targets/releases/2.76.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:97603f75d170a2875d79d012324b7c950de87b670010af9f2ba2b857f4207500
+  '2.77.2':
+    # https://tuf.werf.io/targets/releases/2.77.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:6176bb1a3d53f166214f4ded5f6f23b95737d5fdb85cc98d033b5f048fedea3e
+    # https://tuf.werf.io/targets/releases/2.77.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:3f90220dee768bec771345dd85477dfee47a6c72576ee6f1370424ec0e33d80c
+    # https://tuf.werf.io/targets/releases/2.77.2/linux-amd64/bin/werf
+    linux-amd64: sha256:b7fded3e08a44059a04864dfd086d1628b520fafa7f6945c86112a687cf61e42
+    # https://tuf.werf.io/targets/releases/2.77.2/linux-arm64/bin/werf
+    linux-arm64: sha256:5ba2bbb7fa5ef4370723011cc5ce72c4a2c244a5f8865080e607078c487c1da5
+    # https://tuf.werf.io/targets/releases/2.77.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a7582ae966b04421b77c3d884947922abb8f355e836e1c610e272c33a96fd022
+  '2.78.2':
+    # https://tuf.werf.io/targets/releases/2.78.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:63c30c815c7b969175decd993332f6fe27b87cde087dd3df16e5cb279b9c4e2f
+    # https://tuf.werf.io/targets/releases/2.78.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:69b46d7c09c5ed6a5a8ff76f9db12353ee7762263794b401e044433d5d38116f
+    # https://tuf.werf.io/targets/releases/2.78.2/linux-amd64/bin/werf
+    linux-amd64: sha256:2b6a1a8b8a09d26ec45180edddaa06e1309e367566dbe8167a4058a29eabd8f3
+    # https://tuf.werf.io/targets/releases/2.78.2/linux-arm64/bin/werf
+    linux-arm64: sha256:d87ba33fd18af061431108bb6babbacf7d3c50af8fcda8cd6b26f616c43a7976
+    # https://tuf.werf.io/targets/releases/2.78.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:ecdb196e2f73b14fd0978236483ae6b09942674dd03414c799173fed0f318ba6
+  '2.79.2':
+    # https://tuf.werf.io/targets/releases/2.79.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:4664a93e364a0c88bea75b08b58727e2c71ef54835c50ca3719eda45955f83ce
+    # https://tuf.werf.io/targets/releases/2.79.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:79372c412fc49ae2093cfc106bf476f6b4fe0f2ea9900ca236da7e0d3e9bf0d0
+    # https://tuf.werf.io/targets/releases/2.79.2/linux-amd64/bin/werf
+    linux-amd64: sha256:16feb4b5effa52ca653334d3c6ece1e0b9f1343cb0e72cb7e3f80a288d254e66
+    # https://tuf.werf.io/targets/releases/2.79.2/linux-arm64/bin/werf
+    linux-arm64: sha256:eac10514acfd292c76eb151a7f86985ad297fe49306e484d64338fc87d00c919
+    # https://tuf.werf.io/targets/releases/2.79.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:2152bb8e1454ee15351ddf0842ced5e95372c2a5c962ae721040323462c293d8
+  '2.80.2':
+    # https://tuf.werf.io/targets/releases/2.80.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:e8f026fe7f958db26929b515287f327fae46945669b24abaf009d2190f08507d
+    # https://tuf.werf.io/targets/releases/2.80.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:d1ad1a35dd58f9f0c9ef602263a8a3ac132636f6affd8254508c8aa31e49345d
+    # https://tuf.werf.io/targets/releases/2.80.2/linux-amd64/bin/werf
+    linux-amd64: sha256:96516fb562135d4ceb1fcedde5635a5cdab0589991728b28984909dd392f9d2b
+    # https://tuf.werf.io/targets/releases/2.80.2/linux-arm64/bin/werf
+    linux-arm64: sha256:6c13e931f596214ff5223aedf5427d82f3a78b37bdb219346261bc6676bacc41
+    # https://tuf.werf.io/targets/releases/2.80.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:271ad493e71b70ed3f5e1b44ead2db446726567f5e68b565e3295ed020bdcca1
+  '2.81.4':
+    # https://tuf.werf.io/targets/releases/2.81.4/darwin-amd64/bin/werf
+    darwin-amd64: sha256:87fa722e4fb680f0ea7cd529fa507df5942218c751e73afacc42b2ae30e52926
+    # https://tuf.werf.io/targets/releases/2.81.4/darwin-arm64/bin/werf
+    darwin-arm64: sha256:4bd9cf42d4452306550ac0f5986f4a2315b64be2d8544b8246906495b2da63cb
+    # https://tuf.werf.io/targets/releases/2.81.4/linux-amd64/bin/werf
+    linux-amd64: sha256:228fd8e88965d48c66e9e72ca6b71f4a6779266b9535250f78b89d574f270fb2
+    # https://tuf.werf.io/targets/releases/2.81.4/linux-arm64/bin/werf
+    linux-arm64: sha256:e91e162480dc09bd67f4bdbc5c7ba251c9500b5fd8f03a386f08e1d61eba1f1d
+    # https://tuf.werf.io/targets/releases/2.81.4/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a1fd449c39e3efb5e4e351d29872fde711ca6f5000d5f92f398d249cc13237ec
+  '2.83.0':
+    # https://tuf.werf.io/targets/releases/2.83.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:94c8d48e7a35d2be29cbd70c21dc894a71c2026c70b32403683fd754ac169308
+    # https://tuf.werf.io/targets/releases/2.83.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:bfc6edc3b7954429df416e3106e84a17f058437d1381fe90f655bccdc0c661bd
+    # https://tuf.werf.io/targets/releases/2.83.0/linux-amd64/bin/werf
+    linux-amd64: sha256:e8f31e97d9c2bb8674d6bd11d6aaf4d393c2a7016fb413b3af6defd46d37fc9a
+    # https://tuf.werf.io/targets/releases/2.83.0/linux-arm64/bin/werf
+    linux-arm64: sha256:933f8abbeee702e12806d6f8a4d0403dcac61f00b20900910cbc11de644baddf
+    # https://tuf.werf.io/targets/releases/2.83.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:17eca2b1397b8a0b865f654e18e219f30f91996200bdcd18ad38104bb4156afe
+  '2.84.0':
+    # https://tuf.werf.io/targets/releases/2.84.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:bafc71acfb5090768745f2872becf76137df8c3ccde072d8712f75271714ef27
+    # https://tuf.werf.io/targets/releases/2.84.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:2c2f37ea1e0a8fda6ed5846cdde4d5f32c1c4b2c7a32cfa53c065cf173a7a3b9
+    # https://tuf.werf.io/targets/releases/2.84.0/linux-amd64/bin/werf
+    linux-amd64: sha256:b08d4408d8a9b09387e6994afb779e46c11635135fdb8b2312b49255685a2050
+    # https://tuf.werf.io/targets/releases/2.84.0/linux-arm64/bin/werf
+    linux-arm64: sha256:d045546419f3cf2de0fc20a2684ccc1f75c188552aa466445a4260a94fa21dd6
+    # https://tuf.werf.io/targets/releases/2.84.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:9add11025368cad2b97e8f5cf346031706582516d4e867ad9e1f3e14c85220ef
+  '2.84.1':
+    # https://tuf.werf.io/targets/releases/2.84.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:1f55f52e8205d5d8f6e963ff72c04bf202bff1c542f44edbd6f6ffca9dac224e
+    # https://tuf.werf.io/targets/releases/2.84.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:cd0581676b0bd611e9ac24ee3b86fa9009ea56591f9959c62b1c162127fb3937
+    # https://tuf.werf.io/targets/releases/2.84.1/linux-amd64/bin/werf
+    linux-amd64: sha256:a47a7d8a674c3c4ce12db6c765d67a2f772e078922ed7dc6327f41746f384f41
+    # https://tuf.werf.io/targets/releases/2.84.1/linux-arm64/bin/werf
+    linux-arm64: sha256:782a9a04f80e41b7ae893193b63265c3cf15ca64f4a7172fa9d38a15fcaf80b2
+    # https://tuf.werf.io/targets/releases/2.84.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:f1f2a7a40eb906919c36278fbeedbac8991564478ea99667c34453ad240d10e0
+  '2.85.0':
+    # https://tuf.werf.io/targets/releases/2.85.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:9450a4aeb3cfa30582e5633a2093933addebd18cc9125f77fefdabf9aaa7dae2
+    # https://tuf.werf.io/targets/releases/2.85.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:bb22dbc0b1a7b50087629681247250578a1787e4b0568d62b5ca249529b1862a
+    # https://tuf.werf.io/targets/releases/2.85.0/linux-amd64/bin/werf
+    linux-amd64: sha256:f5bd61f821f9e2181845c1830c97b38f3463cb468f4db81beedf88c833de38c5
+    # https://tuf.werf.io/targets/releases/2.85.0/linux-arm64/bin/werf
+    linux-arm64: sha256:ee30aabdcb0c88632382b65744ac4369a4fb8902308fbafad7ca133b5f0ffc53
+    # https://tuf.werf.io/targets/releases/2.85.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:6cdd8e63b264fdea23fd4bd5cb466d174294007410f08077c80973222c07a8e2
+  '3.12.1':
+    # https://tuf.werf.io/targets/releases/3.12.1/darwin-amd64/bin/werf
+    darwin-amd64: sha256:d31a9f7545eee81e17da22b472cff60c1b66c0ce0feb6eafe2c78130542bef4c
+    # https://tuf.werf.io/targets/releases/3.12.1/darwin-arm64/bin/werf
+    darwin-arm64: sha256:98e71cbe244d6bba972320fb3ed6152de365cee580461edc4c4c866877460d56
+    # https://tuf.werf.io/targets/releases/3.12.1/linux-amd64/bin/werf
+    linux-amd64: sha256:c88bcdf6320e738887fcafbefe060edc2d3db4fb5662c7668a51d3838ed6b6f7
+    # https://tuf.werf.io/targets/releases/3.12.1/linux-arm64/bin/werf
+    linux-arm64: sha256:e768cdd1f0251648064c5ecaec92b133cf590a7cbd47c21b73a4b692e602b9a0
+    # https://tuf.werf.io/targets/releases/3.12.1/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:1a77c54e71540bad3867002126264033f95966df17d0e74d6a92ec4fdad7c78e
+  '3.12.2':
+    # https://tuf.werf.io/targets/releases/3.12.2/darwin-amd64/bin/werf
+    darwin-amd64: sha256:c34055f108f6e477e4a4991a2108cc2ff892783bc646f7e592b3ef7b8090fd64
+    # https://tuf.werf.io/targets/releases/3.12.2/darwin-arm64/bin/werf
+    darwin-arm64: sha256:9dca3af234220e27304031bd5bba9cd4263179942a8fc286867add5d92902097
+    # https://tuf.werf.io/targets/releases/3.12.2/linux-amd64/bin/werf
+    linux-amd64: sha256:565a9508d5610551625008cd697a5a198535a9eab0f2b243e6e65c98700e615e
+    # https://tuf.werf.io/targets/releases/3.12.2/linux-arm64/bin/werf
+    linux-arm64: sha256:7800825285d98705bbd166f31ca8ea528a129729a3112618318bed6e34845557
+    # https://tuf.werf.io/targets/releases/3.12.2/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:4fa9c24abbf32c095c86e9a7477115c956ffdfa412045c866a64c5a04dfa9711
+  '3.14.0':
+    # https://tuf.werf.io/targets/releases/3.14.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:ce30bf57643e4d15bb7e3a1a30a17986605b4ad8610d9cf27d920a57d4576c21
+    # https://tuf.werf.io/targets/releases/3.14.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:187722c6f0be4853c658fd082715b3e6c8c59cfdf5f2077bf7cbd40ccacc695f
+    # https://tuf.werf.io/targets/releases/3.14.0/linux-amd64/bin/werf
+    linux-amd64: sha256:8c7755f8e611c36ab4a1f0a53fcb06371780f7652c051233f62a93bf7f186fce
+    # https://tuf.werf.io/targets/releases/3.14.0/linux-arm64/bin/werf
+    linux-arm64: sha256:2783e05b569af7324990323dbdc22d7579bc0f72a044945b6944b238ef9020c7
+    # https://tuf.werf.io/targets/releases/3.14.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:2d2860e1616d152c71d49cb6b60d7f3a77b7712639994bdcf52121ac2db870ae
