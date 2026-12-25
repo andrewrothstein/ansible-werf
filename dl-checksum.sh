@@ -61,6 +61,6 @@ dlver () {
     dl "$ver" windows amd64 .exe
 }
 
-for v in "${@:-3.14.0}"; do
+for v in "${@:-3.15.0}"; do
     dlver "$v"
 done

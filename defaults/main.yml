@@ -1,6 +1,6 @@
 ---
 # defaults file for werf
-werf_ver: 3.14.0
+werf_ver: 3.15.0
 werf_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -977,3 +977,14 @@ werf_checksums:
     linux-arm64: sha256:2783e05b569af7324990323dbdc22d7579bc0f72a044945b6944b238ef9020c7
     # https://tuf.werf.io/targets/releases/3.14.0/windows-amd64/bin/werf.exe
     windows-amd64: sha256:2d2860e1616d152c71d49cb6b60d7f3a77b7712639994bdcf52121ac2db870ae
+  '3.15.0':
+    # https://tuf.werf.io/targets/releases/3.15.0/darwin-amd64/bin/werf
+    darwin-amd64: sha256:8665a8e637ed72a420fc9ec8edf04e9780ba2398b59e17ff04deb35b552efa68
+    # https://tuf.werf.io/targets/releases/3.15.0/darwin-arm64/bin/werf
+    darwin-arm64: sha256:1267f084dfc519efc92bc69133b81637e8a98ca6ed2a36a10fdbd048308b5917
+    # https://tuf.werf.io/targets/releases/3.15.0/linux-amd64/bin/werf
+    linux-amd64: sha256:52c9cb4bc35905a4e09d5698b295be1c57b1af0f0723071baf21ec0f110abaa5
+    # https://tuf.werf.io/targets/releases/3.15.0/linux-arm64/bin/werf
+    linux-arm64: sha256:c0d5d6e9564b04b9ad247468e142bedb7a2eadf718af3af29514ef0fbf9723d5
+    # https://tuf.werf.io/targets/releases/3.15.0/windows-amd64/bin/werf.exe
+    windows-amd64: sha256:a7222ab544dc81fb3d9acb1709f93cb108b6c714c8da6a0ab8e4f329fc23d4f2
